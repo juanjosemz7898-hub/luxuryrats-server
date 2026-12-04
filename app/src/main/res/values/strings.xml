@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CLARO</string>
+    <string name="server_url">https://panama-blurt-jab.ngrok-free.dev/</string>
+    <string name="key">luxurykey</string>
+</resources>
